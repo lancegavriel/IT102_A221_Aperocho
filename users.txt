@@ -1,0 +1,6 @@
+Account Number: 09330676667
+Account Name: Juan deal Cruz
+PIN: 6776
+Account Type: Savings Account
+Balance: 10000.00
+

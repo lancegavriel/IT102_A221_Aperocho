@@ -1,0 +1,64 @@
+Timestamp: 2026-12-17 16:13:04
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Deposit
+Amount: ₱10000.00
+Balance After: ₱20000.00
+
+Timestamp: 2026-12-17 16:13:13
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Withdraw
+Amount: ₱10000.00
+Balance After: ₱10000.00
+
+Timestamp: 2026-12-17 19:48:52
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Deposit
+Amount: ₱1000.00
+Balance After: ₱11000.00
+
+Timestamp: 2026-12-17 19:49:10
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Withdraw
+Amount: ₱1000.00
+Balance After: ₱10000.00
+
+Timestamp: 2026-12-17 20:01:13
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Deposit
+Amount: ₱1000.00
+Balance After: ₱11000.00
+
+Timestamp: 2026-12-17 20:01:32
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Withdraw
+Amount: ₱1000.00
+Balance After: ₱10000.00
+
+Timestamp: 2026-12-17 20:14:36
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Deposit
+Amount: ₱1000.00
+Balance After: ₱11000.00
+
+Timestamp: 2026-12-17 20:15:01
+Account Number: 09330676667
+Account: Juan deal Cruz
+Account Type: Savings Account
+Transaction: Withdraw
+Amount: ₱1000.00
+Balance After: ₱10000.00
+
